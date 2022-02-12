@@ -7,3 +7,13 @@ sudo mount -t vboxsf <host folder> <guest folder>
 sudo service vsftpd restart
 
 ```
+
+### port forwarding
+[tutorial] (https://www.youtube.com/watch?v=YhcXd74xF3Q)
+
+```
+settings --> Network --> Nat --> Advance ---> port forwarding
+
+TCP       |     host port 2222      |  guest port 22   |
+WinSCP    | host 127.0.0.1          |  sftp            |   username    |    password   |
+```
