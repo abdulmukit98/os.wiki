@@ -19,7 +19,12 @@ sudo service vsftpd restart
 settings --> Network --> Nat --> Advance ---> port forwarding
 
 TCP       |     host port 2222      |  guest port 22   |
-WinSCP    | host 127.0.0.1          |  sftp            |   username    |    password   |
+
+Then in WinSCP
+    host 127.0.0.1    
+    sftp        
+    username  
+    password  
 ```
 
 ### using host net
