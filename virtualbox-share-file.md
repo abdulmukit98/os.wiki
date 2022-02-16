@@ -21,3 +21,6 @@ settings --> Network --> Nat --> Advance ---> port forwarding
 TCP       |     host port 2222      |  guest port 22   |
 WinSCP    | host 127.0.0.1          |  sftp            |   username    |    password   |
 ```
+
+### using host net
+![host](https://github.com/abdulmukit98/os/blob/master/icons/wifi.PNG)
