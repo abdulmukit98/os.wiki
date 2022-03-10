@@ -10,7 +10,8 @@ This code manage administer permission. Run windows terminal as adminstrator the
 Set-ExecutionPolicy RemoteSigned
 ` 
 
-PowerShell Function type
+<br><br><br>
+### code
 ```
 cd e:
 function cdd{
